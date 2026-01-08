@@ -1,0 +1,92 @@
+<!-- Made by Arnav -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spanish Spelling Game</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Megrim&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="style.css" rel="stylesheet"/>
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="ps">
+        <div class="parent">
+        <h1 class="main-header h1s center">Spanish Spelling Game</h1>
+        <button class="restart-btn">Restart</button>
+        <button class="btn--show-modal">Instructions</button>
+        </div>
+        <p class="score correct center">Correct: 0</p>
+        <p class="score wrong center">Wrong: 0</p>
+        </div>
+        <div class="flex">
+        <div class="update q">
+            <h2 class="update-text v">Add Some Words To Be Quizzed On</h2>
+        </div>
+        </div>
+        <div class="flex">
+            <div class="question">
+                <h1 class="h1s a">Add Some Words To Be Quizzed On</h1>
+            </div>
+            </div>
+            <div class="w hide">
+            <form class="answer flex guess">
+                <label class="ps center">What does the word above mean in SPANISH? <span class="x">(No Spaces At Starting & Ending of words or sentences)</span></label>
+                <input type="text" class="guess-input z"/>
+            </form>
+            <div class="flex">
+                <button class="check j">Check</button>
+            </div>
+        </div>
+        <form class="add">
+            <div class="answer flex guess">
+                <label class="ps center">What word in ENGLISH would you like to add? <span class="x">(No Spaces At Starting & Ending of words or sentences otherwise you might fail the question when asked)</span></label>
+                <input type="text" class="guess-input l"/>
+            </div>
+            <div class="answer flex guess2">
+                <label class="ps center">What does the word you just added mean in SPANISH?  <span class="x">(No Spaces At Starting & Ending of words or sentences otherwise you might fail the question when asked)</span></label>
+                <input type="text" class="guess-input m"/>
+            </div>
+            <div class="starter-btns">
+            <div class="flex">
+                <button class="add-btn check f">Add Word</button>
+            </div>
+            <div class="flex">
+                <button class="add-btn check e">Done Adding Words</button>
+            </div>
+        </div>
+        <div class="b hide"><div class="warning"><button class="icon-btn"><ion-icon class="icon0" name="close-outline"></ion-icon></button><p>Invalid input(Word has not been counted), please put in an proper input(No spaces at starting & ending of words or sentences, must include letters or numbers, and no empty values)!</p></div></div>
+        <div class="g hide"><div class="warning2"><button class="icon-btn"><ion-icon class="icon" name="close-outline"></ion-icon></button><p>Please add some words first, then you can play!</p></div></div>
+        </form>
+        <div class="modal hide">
+            <button class="btn--close-modal">&times;</button>
+                <h1 class="instr"><strong>Instructions</strong></h1>
+                <ol class="instr-list">
+                    <li class="instr-list-items">Add a word in English in the box that says, "What word in ENGLISH would you like to add? (No Spaces At Starting & Ending of words or sentences otherwise you might fail the question when asked)"</li>
+                    <li class="instr-list-items">Add what the word that you just added in English means in Spanish in the box that says, "What does the word you just added mean in SPANISH? (No Spaces At Starting & Ending of words or sentences otherwise you might fail the question when asked)"</li>
+                    <li class="instr-list-items">Keep on repeating steps 1 and 2 until you are done adding words to the list of words you want to be quizzed on(by using the "Add Word" button), once you have added all the words you want to be quizzed on, click the "Done Adding Words" button</li>
+                    <li class="instr-list-items">You should then get words in English to spell in Spanish, keep on answering them</li>
+                    <li class="instr-list-items">If you want to restart click the restart button, and your screen will refresh as if you just got on the game</li>
+                </ol>
+                <p class="flexable-p">Note this game is for computers or tablets or anything around the size range of these devices, not for phone type screen sizes(because media queries, which are used to create responsive designs, would take quite some of time to make - maybe I will do it in the future if I have time)</p>
+          </div>
+        <div class="wordks">
+            <h3>Added Words</h3>
+        <ul class="list-words">
+            <li class="mv">Add Some Words To Be Quizzed On</li>
+        </ul>
+    </div>
+        </div>
+          <div class="overlay hide"></div>
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    </body>
+</html>
